@@ -1,0 +1,22 @@
+.crew {
+  min-height: 100vh;
+  background: url("../assets/crew/background-crew-desktop.jpg") no-repeat center/cover;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 3rem 8rem;
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.right {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}

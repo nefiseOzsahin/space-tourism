@@ -1,0 +1,116 @@
+/* src/pages/HomePage.module.css */
+
+.homeContainer {
+  /* Arkaplan resmi */
+  width: 100%;
+  min-height: 100vh;
+  height: 100vh;
+  background-image: url("/home/background-home-desktop.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 80%;
+  max-width: 1200px;
+}
+
+.text {
+  max-width: 500px;
+  color: white;
+}
+.text h2 {
+  font-size: 1.5rem;
+  font-weight: 400;
+  font-family: var(--font-subheading);
+  letter-spacing: 4.75px;
+  text-transform: uppercase;
+}
+
+.text h1 {
+  font-size: 8rem;
+  margin: 10px 0;
+  font-family: var(--font-heading);
+
+}
+
+.text p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-top: 20px;
+  font-family: var(--font-body);
+}
+
+.explore {
+  width: 200px;
+  height: 200px;
+  background-color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  font-family: var(--font-heading);
+  color:black
+}
+
+.explore:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 40px rgba(255, 255, 255, 0.6);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .homeContainer {
+    background-image: url("/home/background-home-tablet.jpg");
+  }
+
+  .content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .text h1 {
+    font-size: 4rem;
+  }
+
+  .explore {
+    margin-top: 40px;
+    width: 150px;
+    height: 150px;
+  }
+}
+
+@media (max-width: 768px) {
+  .homeContainer {
+    background-image: url("/home/background-home-mobile.jpg");
+  }
+
+  .text h2 {
+    font-size: 1.2rem;
+  }
+
+  .text h1 {
+    font-size: 3rem;
+  }
+
+  .text p {
+    font-size: 1rem;
+  }
+
+  .explore {
+    width: 120px;
+    height: 120px;
+    font-size: 1.2rem;
+  }
+}

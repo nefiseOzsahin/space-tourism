@@ -1,0 +1,92 @@
+/* Moon.module.css */
+
+.moonContainer {
+  max-width: 500px;
+  color: white;
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-size: 5rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  margin: 0 0 20px 0;
+}
+
+.description {
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: var(--color-light);
+  margin-bottom: 40px;
+}
+
+.divider {
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.2);
+  margin: 40px 0;
+}
+
+.stats {
+  display: flex;
+  gap: 60px;
+}
+
+.statItem {
+  flex: 1;
+}
+
+.statLabel {
+  font-family: var(--font-subheading);
+  font-size: 0.875rem;
+  letter-spacing: 2.36px;
+  text-transform: uppercase;
+  color: var(--color-light);
+  margin-bottom: 10px;
+}
+
+.statValue {
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  text-transform: uppercase;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .title {
+    font-size: 4rem;
+  }
+  
+  .description {
+    font-size: 1rem;
+  }
+  
+  .stats {
+    justify-content: center;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 3rem;
+  }
+  
+  .description {
+    font-size: 0.9rem;
+  }
+  
+  .stats {
+    flex-direction: column;
+    gap: 30px;
+    text-align: center;
+  }
+  
+  .statLabel {
+    font-size: 0.8rem;
+  }
+  
+  .statValue {
+    font-size: 1.5rem;
+  }
+}
